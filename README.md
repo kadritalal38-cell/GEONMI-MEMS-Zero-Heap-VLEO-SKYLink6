@@ -1,6 +1,12 @@
 🌌 GEONMI-MEMS Zero-Heap VLEO 6 SkyLink
 ### *Autonomous VLEO Satellite Swarm Orchestration & Commercial Orbital Intelligence*
-#space #Business #satellite #new space #Zero-Heap #VLEO 
+
+![Space](https://shields.io)
+![Business](https://shields.io)
+![Satellite](https://shields.io)
+![New Space](https://shields.io)
+![Zero-Heap](https://shields.io)
+![VLEO](https://shields.io)
 
 System Scope & Compliance Notice:
 The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, strictly operating outside any military domain or defense application.
