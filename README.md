@@ -1,4 +1,4 @@
-🌌 GEONMI-MEMS Zero-Heap VLEO 6 SkyLink
+# GEONMI-MEMS Zero-Heap VLEO 6 SkyLink
 ### *Autonomous VLEO Satellite Swarm Orchestration & Commercial Orbital Intelligence*
 
 ![Space](https://shields.io)
