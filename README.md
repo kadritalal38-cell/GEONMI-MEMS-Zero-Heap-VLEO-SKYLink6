@@ -42,6 +42,10 @@ The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorou
 
 ---
 
+<img width="719" height="1253" alt="Screenshot_٢٠٢٦١٢١٨-١٠٤٠٤٣_Chrome" src="https://github.com/user-attachments/assets/602349db-f6fe-4242-b928-ee35f2d31663" />
+
+---
+
 ### 2. Run #63 — Black-Box Isolation, Fuzzing & Jamming Resilience
 * **Black-Box Boundary Verification:** Tested against the compiled closed-source core (`HPP SHA-256: 1f2a08bb...`) with zero source-code exposure.
 * **Extreme Stress Testing:** Executed `10,000 / 10,000` randomized fuzzing iterations with **zero crashes** and strictly deterministic behavior.
