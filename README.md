@@ -77,7 +77,7 @@ The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorou
   
 ---
 --------------------------------------------------------------------------------
-3. FINANCIAL IMPACT & ROI POTENTIAL
+## 3. FINANCIAL IMPACT & ROI POTENTIAL
 --------------------------------------------------------------------------------
 Financial Metric                    | Performance Improvement | Direct Economic Value
 ------------------------------------|-------------------------|-----------------------------------------------------------
