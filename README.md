@@ -13,8 +13,7 @@ The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, st
 
 Proprietary Security Notice: 
 The core proprietary algorithms and kernel source code are securely hosted within an isolated, black-box private repository to ensure ultra-fast execution and maximum intellectual property protection. Access is strictly governed via authorized licensing agreements.
-
-<img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/bd7c0214-0d2e-400e-8483-fac524246f4e" />
+---
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/6ea0a272-bdc9-491f-a96c-7f571a38df89" />
 Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 
