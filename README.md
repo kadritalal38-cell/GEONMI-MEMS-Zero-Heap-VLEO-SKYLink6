@@ -16,12 +16,12 @@
 
 
 --------------------------------------------------------------------------------
-1. EXECUTIVE OVERVIEW
+## 1. EXECUTIVE OVERVIEW
 --------------------------------------------------------------------------------
 GEONMI-MEMS SkyLink is a pioneering embedded software orchestration framework designed to coordinate and manage satellite constellations operating in Very Low Earth Orbit (VLEO). Engineered to run directly on bare-metal hardware (Freestanding / Zero-Std Compliance) with 0% library overhead, the platform guarantees real-time execution, maximum operational reliability, and deterministic synchronization across commercial space missions.
 
 --------------------------------------------------------------------------------
-2. TECHNICAL & DEVELOPMENTAL MILESTONES
+## 2. TECHNICAL & DEVELOPMENTAL MILESTONES
 --------------------------------------------------------------------------------
 - Real-Time Determinism: Executes complete operational cycles using strict Zero-Heap / Static Allocation, completely eliminating memory fragmentation and memory leakage risks.
 - Edge-AI Data Efficiency: Enables onboard telemetry processing prior to ground-station downlink, reducing total transmitted data payload sizes by up to 75%.
