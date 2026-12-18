@@ -53,6 +53,12 @@ The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorou
 
 ---
 
+<img width="720" height="1208" alt="Screenshot_٢٠٢٦١٢١٨-١٠٣٦١١_Chrome" src="https://github.com/user-attachments/assets/1c098c99-340b-484b-a280-a75aa6984e18" />
+
+
+
+---
+
 ### 3. Run #66 — Nanosecond Real-Time Execution & Memory Optimization
 * **Sub-Microsecond Execution (`x86_64` Baseline):**
   * **Mean Latency:** `30 ns` *(Threshold: ≤ 10,000 ns)* — **PASS**
