@@ -94,11 +94,14 @@ Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare
 
 Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 --------------------------------------------------------------------------------
-4. COMMERCIAL LICENSING & ACQUISITION
+
+System Scope and Compliance Notice: The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, operating exclusively independently of any military or defense-related applications.
+
+Security Notice: The proprietary core algorithms and their source code are securely hosted within an isolated private repository to ensure high-speed execution and maximum protection of intellectual property. Access is governed by non-disclosure agreements and authorized licenses.
 --------------------------------------------------------------------------------
 The GEONMI-MEMS SkyLink framework is available to major aerospace entities, commercial satellite operators, and institutional investors under two primary structures:
-1. Commercial Licensing: Operational deployment rights for commercial satellite constellations and payload integration.
-2. Full Technology Acquisition: Complete buyout of all intellectual property, architectural designs, and exclusive access to the private black-box repository.
+## Commercial Licensing: Operational deployment rights for commercial satellite constellations and payload integration.
+## Full Technology Acquisition: Complete buyout of all intellectual property, architectural designs, and exclusive access to the private black-box repository.
 
 For acquisition inquiries, licensing terms, or investment evaluations, please reach out via the official channels below:
 - kadritalal38@gmail.com
