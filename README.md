@@ -92,10 +92,10 @@ Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare
 
 ---
 
-Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
+ ### Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 --------------------------------------------------------------------------------
 
-System Scope and Compliance Notice: The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, operating exclusively independently of any military or defense-related applications.
+## System Scope and Compliance Notice: The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, operating exclusively independently of any military or defense-related applications.
 
 Security Notice: The proprietary core algorithms and their source code are securely hosted within an isolated private repository to ensure high-speed execution and maximum protection of intellectual property. Access is governed by non-disclosure agreements and authorized licenses.
 --------------------------------------------------------------------------------
