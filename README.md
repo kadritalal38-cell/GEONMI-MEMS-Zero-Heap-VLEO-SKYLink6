@@ -63,12 +63,13 @@ The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorou
   * **Static RAM (`.data` + `.bss`):** `6,136 Bytes` *(Threshold: ≤ 8,192 B)* — **PASS**
 * **Full Constellation Integrity:** Verified `84/84` active nodes (`7 orbital planes × 12 satellites`) and `84/84` inter-satellite laser links with 100% cryptographic integrity.
 
+----
 
-
+<img width="720" height="1147" alt="Screenshot_٢٠٢٦١٢١٨-١٠٣٣١٣_Chrome" src="https://github.com/user-attachments/assets/26c7f88c-1d4c-419c-84d9-6f1e33395407" />
 
 
   
-
+---
 --------------------------------------------------------------------------------
 3. FINANCIAL IMPACT & ROI POTENTIAL
 --------------------------------------------------------------------------------
