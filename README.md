@@ -99,9 +99,9 @@ System Scope and Compliance Notice: The GEONMI-MEMS SkyLink framework is an enti
 
 Security Notice: The proprietary core algorithms and their source code are securely hosted within an isolated private repository to ensure high-speed execution and maximum protection of intellectual property. Access is governed by non-disclosure agreements and authorized licenses.
 --------------------------------------------------------------------------------
-The GEONMI-MEMS SkyLink framework is available to major aerospace entities, commercial satellite operators, and institutional investors under two primary structures:
-## Commercial Licensing: Operational deployment rights for commercial satellite constellations and payload integration.
-## Full Technology Acquisition: Complete buyout of all intellectual property, architectural designs, and exclusive access to the private black-box repository.
+## The GEONMI-MEMS SkyLink framework is available to major aerospace entities, commercial satellite operators, and institutional investors under two primary structures:
+### Commercial Licensing: Operational deployment rights for commercial satellite constellations and payload integration.
+### Full Technology Acquisition: Complete buyout of all intellectual property, architectural designs, and exclusive access to the private black-box repository.
 
 For acquisition inquiries, licensing terms, or investment evaluations, please reach out via the official channels below:
 - kadritalal38@gmail.com
