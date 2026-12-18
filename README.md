@@ -85,7 +85,14 @@ Operational Expenditure (OPEX)      | 40% - 50% Reduction     | Minimizes relian
 Mission Lifespan Extension          | +25% Lifespan           | Algorithmic drag neutralization and optimized propulsion vector holding in VLEO.
 Power Consumption                   | Up to 60% Savings       | Integrates low-level processor sleep instructions between execution cycles.
 Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare-metal footprint allows immediate integration without legacy runtime bloat.
+---
+<img width="1284" height="709" alt="image_bff1ddee" src="https://github.com/user-attachments/assets/1f40a4b6-2453-4f5d-a1de-c519834b6335" />
 
+
+
+---
+
+Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 --------------------------------------------------------------------------------
 4. COMMERCIAL LICENSING & ACQUISITION
 --------------------------------------------------------------------------------
