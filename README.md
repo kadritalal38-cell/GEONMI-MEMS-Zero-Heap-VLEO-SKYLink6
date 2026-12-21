@@ -34,7 +34,7 @@ GEONMI-MEMS SkyLink is a pioneering embedded software orchestration framework de
 The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorous, automated **Black-Box Software-in-the-Loop (SIL)** verification via GitHub Actions. All test suites passed with **100% deterministic compliance**, qualifying the codebase for immediate **Hardware-in-the-Loop (HIL)** testing and deployment on flight-grade target hardware.
 
 ---
-### Latest Qualification Milestone: Independent IV&V HIL Gate (Run #86) — `GO_FOR_HIL`
+### 1.Latest Qualification Milestone: Independent IV&V HIL Gate (Run #86) — `GO_FOR_HIL`
 
 Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.6)** has cleared a 7-gate automated Independent Verification & Validation (`skylink6-hil-gate`) pipeline cross-compiled for bare-metal ARM targets (`arm-none-eabi-g++ 14.2.1` under `-Wall -Wextra -Werror`):
 
@@ -43,14 +43,13 @@ Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.
 * **Radiation & Memory Fault Immunity:** Subjected to **50,000** randomized Out-of-Bounds (OOB) and Single-Event Upset (SEU) fault-injection cycles (`IVV-07`), maintaining **0 Undefined Behavior (`0_UB`)** and **0 state corruptions**.
 * **Tamper-Evident Audit Trail:** Target header integrity (`a3db01e3...`) and execution artifacts are cryptographically sealed via SHA-256 (`fe3ad271c57a9d58ecd3cbcfbd4116dc78c34fd04d52ef8197b6ef2505d53dd0`), certifying immediate readiness for Hardware-in-the-Loop (HIL) deployment.
 
-![Independent IV&V HIL Qualification Report - Run #86](PATH_TO_YOUR_SCREENSHOT.png)
+---
 
+<img width="718" height="1277" alt="Screenshot_٢٠٢٦١٢٢١-٠٤١٠٣٤_Chrome" src="https://github.com/user-attachments/assets/d452782e-679f-478d-b2a4-c24f23ea32bc" />
 
+---
 
-
-
-
-### 1. Run #62 — Cryptographic SIL Audit & Aerospace Standards Compliance
+### 2. Run #62 — Cryptographic SIL Audit & Aerospace Standards Compliance
 * **International Standards Alignment:** Verified freestanding ABI compliance (no exceptions, no RTTI) aligned with **NASA NPR 7150.2D**, **MISRA C++:2023**, **RTCA DO-178C (DAL-A)**, and **ECSS-E-ST-40C / Q-ST-80C**.
 * **Zero-Heap Enforcement:** `0` dynamic memory allocations verified (`MISRA 18-4-1`), with an initial static footprint of `8,301 Bytes`.
 * **Cryptographic Sealing:** Generated tamper-evident **SHA-256** verification seals confirming build integrity.
@@ -61,7 +60,7 @@ Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.
 
 ---
 
-### 2. Run #63 — Black-Box Isolation, Fuzzing & Jamming Resilience
+### 3. Run #63 — Black-Box Isolation, Fuzzing & Jamming Resilience
 * **Black-Box Boundary Verification:** Tested against the compiled closed-source core (`HPP SHA-256: 1f2a08bb...`) with zero source-code exposure.
 * **Extreme Stress Testing:** Executed `10,000 / 10,000` randomized fuzzing iterations with **zero crashes** and strictly deterministic behavior.
 * **Autonomous Fault & Jamming Mitigation:** Verified cascading leader failover (`2/2`), external RF/cosmic jamming neutralization (`1/1`), and inter-ring fault isolation (`6/6`).
@@ -74,7 +73,7 @@ Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.
 
 ---
 
-### 3. Run #66 — Nanosecond Real-Time Execution & Memory Optimization
+### 4. Run #66 — Nanosecond Real-Time Execution & Memory Optimization
 * **Sub-Microsecond Execution (`x86_64` Baseline):**
   * **Mean Latency:** `30 ns` *(Threshold: ≤ 10,000 ns)* — **PASS**
   * **Worst-Case Execution Time (WCET):** `180 ns` *(Threshold: ≤ 50,000 ns)* — **PASS**
