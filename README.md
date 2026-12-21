@@ -59,8 +59,7 @@ Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.
 
 ---
 
-<img width="718" height="1277" alt="Screenshot_٢٠٢٦١٢٢١-٠٤١٠٣٤_Chrome" src="https://github.com/user-attachments/assets/d452782e-679f-478d-b2a4-c24f23ea32bc" />
-
+<img width="718" height="1232" alt="Screenshot_٢٠٢٦١٢٢١-٠٤١٠٣٤_Chrome" src="https://github.com/user-attachments/assets/6803fef6-4235-4fb6-a665-5dde6a779f5c" />
 ---
 
 ### 2. Run #62 — Cryptographic SIL Audit & Aerospace Standards Compliance
