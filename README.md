@@ -59,6 +59,13 @@ Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.
 
 ---
 
+
+| Verdict | True ARM ROM | Execution Latency | Fault Resilience (OOB/SEU) | Cryptographic Proof |
+| :--- | :--- | :--- | :--- | :--- |
+| **GO_FOR_HIL** (`Run #86`) | **834 Bytes** (`0 Heap`) | **30 ns** Avg (`180 ns` Max) | **50,000 / 50,000** (`0_UB`) | **SHA-256 Verified** |
+
+
+---
 <img width="718" height="1232" alt="Screenshot_٢٠٢٦١٢٢١-٠٤١٠٣٤_Chrome" src="https://github.com/user-attachments/assets/6803fef6-4235-4fb6-a665-5dde6a779f5c" />
 ---
 
