@@ -1,16 +1,17 @@
 # GEONMI-MEMS Zero-Heap VLEO 6 SkyLink
 ### *Autonomous VLEO Satellite Swarm Orchestration & Commercial Orbital Intelligence*
+---
 
-![C++20](https://shields.io)
-![Architecture](https://shields.io)
-![Memory](https://shields.io)
-![Status](https://shields.io)
-![License](https://shields.io)
+[![Space](https://shields.io)](https://github.com)
+[![Aerospace](https://shields.io)](https://github.com)
+[![Satellite](https://shields.io)](https://github.com)
+[![VLEO](https://shields.io)](https://github.com)
+[![Embedded Systems](https://shields.io)](https://github.com)
+[![Bare Metal](https://shields.io)](https://github.com)
 
 
 
-
-
+---
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/6ea0a272-bdc9-491f-a96c-7f571a38df89" />
 
 
