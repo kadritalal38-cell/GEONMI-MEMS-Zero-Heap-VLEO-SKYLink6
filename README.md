@@ -1,6 +1,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25500967.svg)](https://doi.org/10.5281/zenodo.25500967)
 
-# GEONMI-MEMS Zero-Heap VLEO SkyLink6
+# GEONMI-MEMS Zero-Heap VLEO SkyLink 6
 ### *Autonomous VLEO Satellite Swarm Orchestration & Commercial Orbital Intelligence*
 ---
 <p align="left">
