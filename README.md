@@ -141,4 +141,5 @@ Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare
 **Commercial Inquiries:** For inquiries regarding licensing or acquisition opportunities, please contact: **kadritalal38@gmail.com**
 
 ---
-Sole Owner – All Rights Reserved © ** Mohamed Talal Kadri**
+Sole Owner–All Rights Reserved © Mohamed Talal Kadri
+---
