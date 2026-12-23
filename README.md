@@ -48,10 +48,10 @@ GEONMI-MEMS SkyLink is a pioneering embedded software orchestration framework de
 ## 🛡️ Verified via GitHub SIL Testing — Qualified for Hardware-in-the-Loop (HIL) & Target Hardware
 
 The **GEONMI-MEMS** closed-source core (`GEONMI-MEMS.hpp`) has undergone rigorous, automated **Black-Box Software-in-the-Loop (SIL)** verification via GitHub Actions. All test suites passed with **100% deterministic compliance**, qualifying the codebase for immediate **Hardware-in-the-Loop (HIL)** testing and deployment on flight-grade target hardware.
----
+
 > **Note on Verification Ordering:** The CI/CD audit logs below are presented in **reverse chronological order** (from the most recent production benchmark down to earlier baseline validation runs) to highlight the latest system capabilities first.
 
----
+
 ### 1. Latest Qualification Milestone: Independent IV&V HIL Gate (Run #86) — `GO_FOR_HIL`
 
 Building upon the baseline SIL runs archived below, **GEONMI-MEMS SKYLink-6 (v0.6)** has cleared a 7-gate automated Independent Verification & Validation (`skylink6-hil-gate`) pipeline cross-compiled for bare-metal ARM targets (`arm-none-eabi-g++ 14.2.1` under `-Wall -Wextra -Werror`):
