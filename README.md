@@ -128,29 +128,15 @@ Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare
 
 ---
 
- ### Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
---------------------------------------------------------------------------------
+ ## Disclaimer and Licensing
 
-### System Scope and Compliance Notice: The GEONMI-MEMS SkyLink framework is an entirely civil and commercial system, operating exclusively independently of any military or defense-related applications.
+**Disclaimer:** All financial figures provided herein are hypothetical estimates intended for illustrative purposes only; they do not constitute guarantees or a binding contract. This project is an independent, individual endeavor and is not affiliated with any company, organization, or international agency. It has been developed exclusively for civilian and commercial applications, entirely outside the military sphere.
 
-### Security Notice: The proprietary core algorithms and their source code are securely hosted within an isolated private repository to ensure high-speed execution and maximum protection of intellectual property. Access is governed by non-disclosure agreements and authorized licenses.
---------------------------------------------------------------------------------
-### The GEONMI-MEMS SkyLink framework is available to major aerospace entities, commercial satellite operators, and institutional investors under two primary structures:
-### Commercial Licensing: Operational deployment rights for commercial satellite constellations and payload integration.
-### Full Technology Acquisition: Complete buyout of all intellectual property, architectural designs, and exclusive access to the private black-box repository.
 
-For acquisition inquiries, licensing terms, or investment evaluations, please reach out via the official channels below:
-- kadritalal38@gmail.com
-- talal.works38@gmail.com
+**Repository and Access:** The core repository adheres to recognized international standards and is maintained as a private, closed database, subject to a formal non-disclosure agreement (NDA).
 
---------------------------------------------------------------------------------
-### INTELLECTUAL PROPERTY & LEGAL NOTICE
---------------------------------------------------------------------------------
-Copyright (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
 
-Sole Proprietary Owner: Mohamed Talal Kadri
+**Commercial Inquiries:** For inquiries regarding licensing or acquisition opportunities, please contact: **kadritalal38@gmail.com**
 
-LEGAL WARNING & PROPRIETARY NOTICE:
-All architecture design, software structures, algorithms, and technical specifications associated with GEONMI-MEMS SkyLink are the exclusive intellectual property of Mohamed Talal Kadri. 
-
-Unauthorised copying, reverse engineering, redistribution, modification, or commercial derivation of any portion of this framework without prior explicit written authorization from Mohamed Talal Kadri is strictly prohibited and subject to international IP litigation and legal prosecution to the fullest extent permitted by law.
+---
+Sole Owner – All Rights Reserved © ** Mohamed Talal Kadri**
