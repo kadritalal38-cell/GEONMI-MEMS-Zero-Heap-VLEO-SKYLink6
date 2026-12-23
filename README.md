@@ -44,6 +44,12 @@ GEONMI-MEMS SkyLink is a pioneering embedded software orchestration framework de
 - Autonomous Swarm Resiliency: Implements a self-healing laser-mesh network topology that automatically reroutes telemetry, mitigates jamming, and clears orbital hazard anomalies.
 - Multi-Architecture Support: Built for seamless cross-compilation across embedded targets (ARM Cortex-M/A, x86_64) with active low-power hardware instruction handling (WFI / HLT modes).
 
++-----------------------+      +-----------------------------------+      +-----------------------+
+
+|   Raw Sensor Inputs   | ---> |   GEONMI-MEMS SkyLink-6 Core      | ---> |   Deterministic       |
+|  (IMU / MEMS Telemetry)|      |  [ Zero-Heap | O(1) | Bare-Metal ] |      |   VLEO Control Out    |
++-----------------------+      +-----------------------------------+      +-----------------------+
+
 
 ## 🛡️ Verified via GitHub SIL Testing — Qualified for Hardware-in-the-Loop (HIL) & Target Hardware
 
