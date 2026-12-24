@@ -124,8 +124,8 @@ Mission Lifespan Extension          | +25% Lifespan           | Algorithmic drag
 Power Consumption                   | Up to 60% Savings       | Integrates low-level processor sleep instructions between execution cycles.
 Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare-metal footprint allows immediate integration without legacy runtime bloat.
 ---
-<img width="1284" height="709" alt="image_bff1ddee" src="https://github.com/user-attachments/assets/1f40a4b6-2453-4f5d-a1de-c519834b6335" />
 
+<img width="1344" height="756" alt="image_cdfe12d2" src="https://github.com/user-attachments/assets/929eea5b-d27e-43f6-805d-32ee1af2452e" />
 
 
 ---
