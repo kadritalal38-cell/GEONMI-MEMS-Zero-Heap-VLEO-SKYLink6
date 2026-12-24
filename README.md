@@ -137,6 +137,7 @@ Time-to-Market & Integration        | Highly Cost-Effective    | Standalone bare
 
 **Repository and Access:** The core repository adheres to recognized international standards and is maintained as a private, closed database, subject to a formal non-disclosure agreement (NDA).
 
+https://dev.to/kadritalal38/geonmi-mems-zero-heap-vleo-skylink-6-84-satellite-swarm-in-158-kb-ram-l26
 
 **Commercial Inquiries:** For inquiries regarding licensing or acquisition opportunities, please contact: **kadritalal38@gmail.com**
 
